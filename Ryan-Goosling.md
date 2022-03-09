@@ -1,13 +1,11 @@
-# Шаталов Вадим aka RyanGoosling
+# Шаталов Вадим
 
-Шаталов Вадим Павлович
+Московский политехнический университет
 
-Student of Mospolykek
+Студент группы 211-331
 
-Ссылка гитхаб https://github.com/RyanGoosling
+Разработчик проекта "Проект по Технологиям Программирования"
 
-goosev0801@gmail.com
+Ссылка на GitHub: https://github.com/RyanGoosling
 
-Роль
-
-Проделанная работа
+email: goosev0801@gmail.com
