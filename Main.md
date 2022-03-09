@@ -8,6 +8,7 @@
 
 ## Команда проекта
 Над проектом работали студенты Мосполитеха группы 211-331:
+
 [Шаталов Вадим - RyanGoosling](https://github.com/RyanGoosling/ProektTP/wiki/Ryan-Goosling#Шаталов-Вадим-aka-ryangoosling)
 
 
