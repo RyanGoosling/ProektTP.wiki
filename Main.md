@@ -11,6 +11,7 @@
 
 [Шаталов Вадим - RyanGoosling](https://github.com/RyanGoosling/ProektTP/wiki/Ryan-Goosling#Шаталов-Вадим-aka-ryangoosling)
 
+[Кочева Елизавета - Libraaaa](https://github.com/RyanGoosling/ProektTP/wiki/Libraaaa)
 
 # Правила работы с репозиторием
 
