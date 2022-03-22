@@ -13,6 +13,8 @@
 
 [Кочева Елизавета - Libraaaa](https://github.com/RyanGoosling/ProektTP/wiki/Libraaaa)
 
+[Тарасов Александр - sanya1136](https://github.com/RyanGoosling/ProektTP/wiki/sanya1136)
+
 # Правила работы с репозиторием
 
 Данная информация пока недоступна.
