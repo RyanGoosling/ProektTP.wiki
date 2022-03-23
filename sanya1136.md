@@ -10,4 +10,4 @@
 
 Ссылка на GitHub: https://github.com/sanya1136
 
-email: ...
+email: qwertysashag@gmail.com
