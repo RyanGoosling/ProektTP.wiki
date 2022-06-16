@@ -39,7 +39,7 @@
 
 # Диаграмма классов
 
-Данный раздел пока находится в разработке...
+[Use-Case](https://github.com/RyanGoosling/ProektTP/wiki/Use-Case)
 
 # Техническая документация
 
