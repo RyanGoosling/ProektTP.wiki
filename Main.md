@@ -39,7 +39,7 @@
 
 # Диаграмма классов
 
-[Use-Case + Diagram.Client + Diagram.Server](https://github.com/RyanGoosling/ProektTP/wiki/Use-Case Diagram.Server Diagram.Client)
+[Use-Case + Diagram.Client + Diagram.Server](https://github.com/RyanGoosling/ProektTP/wiki/Use-Case---Diagram.Server---Diagram.Client)
 
 # Техническая документация
 
