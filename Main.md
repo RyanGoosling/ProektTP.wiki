@@ -35,11 +35,11 @@
 
 # Docker
 
-Данный раздел пока находится в разработке...
+[Docker File](https://github.com/RyanGoosling/ProektTP/wiki/Docker-File)
 
 # Диаграмма классов
 
-[Use-Case](https://github.com/RyanGoosling/ProektTP/wiki/Use-Case)
+[Use-Case + Diagram.Client + Diagram.Server](https://github.com/RyanGoosling/ProektTP/wiki/Use-Case Diagram.Server Diagram.Client)
 
 # Техническая документация
 
